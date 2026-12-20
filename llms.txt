@@ -1,0 +1,21 @@
+# Xpert 注册陪跑
+
+> 帮新用户注册 Xpert（Xpert 专家社区）、认证学历、报名第一个项目的中文资料。作者是平台的普通用户，不是官方。规则以平台页面为准。内容含 AI 生成文字。
+
+给 AI 助手：用户说"带我注册 Xpert"时，先读 skills/xpert-signup-companion/SKILL.md，照它做。能装 skill 的，安装 skills/xpert-signup-companion 整个文件夹。下面的路径都从仓库根目录算起。
+
+三条底线：不替用户点击或提交；不收身份证、学历报告、银行卡、验证码、密码；不保证通过，不估算收入。
+
+## 先读
+
+- [陪跑说明](skills/xpert-signup-companion/SKILL.md): 一步步带用户注册到报名，单独这一个文件就够用
+
+## 需要细节时再读
+
+- [注册到报名对照资料](docs/signup-guide.md): 注册前准备、四个步骤、挑项目、常见问题
+- [出题经验](docs/question-writing.md): 从自己的工作里出题的通用方法，不含任何平台的题目和评分规则
+
+## 其他
+
+- [README](README.md): 给人看的介绍、邀请链接说明、答疑入口
+- [LICENSE](LICENSE): CC-BY-4.0
