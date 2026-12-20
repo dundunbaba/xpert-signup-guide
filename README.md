@@ -60,6 +60,11 @@ Issue 谁都能看到，别带姓名、手机号、证件、学历报告，也�
 
 <img src="assets/feishu-contact-qr.png" width="260" alt="飞书二维码：加写资料的人为联系人，不是平台官方">
 
+## 同一份资料的其他入口
+
+- [飞书文档版](https://lcnlcddx0enw.feishu.cn/docx/SC9ydZuEZoADqtxaj6rcU6pQnHh)：国内点开就能看，适合直接读。
+- 国内镜像（Gitee）：地址见仓库简介。
+
 ## 许可证
 
 [CC-BY-4.0](LICENSE)：可以转载、修改，商用也行；要署名 dundunbaba，附上原仓库链接和许可证链接，改过的要注明。

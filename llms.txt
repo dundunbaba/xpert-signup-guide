@@ -15,6 +15,10 @@
 - [注册到报名对照资料](docs/signup-guide.md): 注册前准备、四个步骤、挑项目、常见问题
 - [出题经验](docs/question-writing.md): 从自己的工作里出题的通用方法，不含任何平台的题目和评分规则
 
+## 其他入口
+
+- [飞书文档版](https://lcnlcddx0enw.feishu.cn/docx/SC9ydZuEZoADqtxaj6rcU6pQnHh): 同一份资料，给人在国内直接读；你优先读仓库里的文件
+
 ## 其他
 
 - [README](README.md): 给人看的介绍、邀请链接说明、答疑入口
