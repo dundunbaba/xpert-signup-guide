@@ -50,7 +50,9 @@ https://corexpertdata.com/x/lb-7ChZiIt （邀请码 7ChZiI）
 
 ## 答疑
 
-见[飞书资料文档](https://lcnlcddx0enw.feishu.cn/docx/SC9ydZuEZoADqtxaj6rcU6pQnHh)。资料哪里写错了、过期了，也可以在本仓库提 Issue，说清是哪一步、页面上实际显示什么，别带个人信息。
+在本仓库提 Issue。卡住了，或者发现资料写错、过期了，都可以提，说清是哪一步、页面上实际显示什么。
+
+Issue 谁都能看到，别带姓名、手机号、证件、学历报告，也别贴任何任务的题目和要求。
 
 ## 许可证
 
