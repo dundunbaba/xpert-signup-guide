@@ -63,7 +63,7 @@ Issue 谁都能看到，别带姓名、手机号、证件、学历报告，也�
 ## 同一份资料的其他入口
 
 - [飞书文档版](https://lcnlcddx0enw.feishu.cn/docx/SC9ydZuEZoADqtxaj6rcU6pQnHh)：国内点开就能看，适合直接读。
-- 国内镜像（Gitee）：地址见仓库简介。
+- [国内镜像（Gitee）](https://gitee.com/dundunbaba/xpert-signup-guide)：内容和 GitHub 上一样，打不开 GitHub 就用这个。
 
 ## 许可证
 
